@@ -1,61 +1,6 @@
 [
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505&houseSecd=01",
-		"in_date": "20261126",
-		"hsecd": "01",
-		"rse": "02",
-		"type": "APT 1순위",
-		"name": "경희궁 에피트",
-		"addr": "서울특별시 종로구 교남동 28번지 일원",
-		"short_addr": "서울특별시 종로구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "종로구",
-		"apply_nums": "134세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560&houseSecd=01",
-		"in_date": "20261126",
-		"hsecd": "01",
-		"rse": "03",
-		"type": "APT 2순위",
-		"name": "해링턴 플레이스 문래",
-		"addr": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-		"short_addr": "서울특별시 영등포구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "영등포구",
-		"apply_nums": "218세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950090&pblancNo=2026950090&houseSecd=02",
-		"in_date": "20261126",
-		"hsecd": "02",
-		"rse": "05",
-		"type": "오피스텔/도시형생활주택/민간임대",
-		"name": "중화역 라온프라이빗 센트로",
-		"addr": "서울특별시 중랑구 중화동 303-9번지 일원",
-		"short_addr": "서울특별시 중랑구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "중랑구",
-		"apply_nums": "74세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940258&pblancNo=2026940258&houseSecd=11",
-		"in_date": "20261126",
-		"hsecd": "11",
-		"rse": "11",
-		"type": "",
-		"name": "중앙하이츠 원종역(4차)"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261126",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505&houseSecd=01",
 		"in_date": "20261127",
 		"hsecd": "01",
 		"rse": "02",
@@ -652,6 +597,22 @@
 		"apply_nums": "1세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
+		"in_date": "20261202",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "금정역 개성로니엘(5차)"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940267&pblancNo=2026940267&houseSecd=11",
+		"in_date": "20261202",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "달서자이 제니크"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261202",
 		"hsecd": null,
@@ -673,6 +634,14 @@
 		"apply_nums": "765세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
+		"in_date": "20261203",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "금정역 개성로니엘(5차)"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261203",
 		"hsecd": null,
@@ -692,6 +661,14 @@
 		"addr_lv1": "경상북도",
 		"addr_lv2": "영주시",
 		"apply_nums": "765세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
+		"in_date": "20261204",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "금정역 개성로니엘(5차)"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
