@@ -1,274 +1,5 @@
 [
 	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505&houseSecd=01",
-		"in_date": "20261127",
-		"hsecd": "01",
-		"rse": "02",
-		"type": "APT 1순위",
-		"name": "경희궁 에피트",
-		"addr": "서울특별시 종로구 교남동 28번지 일원",
-		"short_addr": "서울특별시 종로구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "종로구",
-		"apply_nums": "134세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261127",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261128",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261129",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "고양 한신더휴 퍼스트원",
-		"addr": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-		"short_addr": "경기도 고양시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "고양시",
-		"apply_nums": "102세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&pblancNo=2026000598&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "고창 데시앙 2블록(공공분양)",
-		"addr": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-		"short_addr": "전북특별자치도 고창군",
-		"addr_lv1": "전북특별자치도",
-		"addr_lv2": "고창군",
-		"apply_nums": "180세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "고창 데시앙 2블록(민영)",
-		"addr": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-		"short_addr": "전북특별자치도 고창군",
-		"addr_lv1": "전북특별자치도",
-		"addr_lv2": "고창군",
-		"apply_nums": "177세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "고창 데시앙 3블록(공공분양)",
-		"addr": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-		"short_addr": "전북특별자치도 고창군",
-		"addr_lv1": "전북특별자치도",
-		"addr_lv2": "고창군",
-		"apply_nums": "531세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000521&pblancNo=2026000521&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "더샵 천안라크원",
-		"addr": "충청남도 천안시 서북구 부대동 354번지 일원",
-		"short_addr": "충청남도 천안시",
-		"addr_lv1": "충청남도",
-		"addr_lv2": "천안시",
-		"apply_nums": "1032세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "두산위브 시그니처 광양",
-		"addr": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
-		"short_addr": "전남광주통합특별시 광양시",
-		"addr_lv1": "전남광주통합특별시",
-		"addr_lv2": "광양시",
-		"apply_nums": "120세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "소사 휴먼빌",
-		"addr": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-		"short_addr": "경기도 부천시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "부천시",
-		"apply_nums": "45세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "연산역 수자인 센트리오",
-		"addr": "부산광역시 연제구 연산동 580-4번지 일원",
-		"short_addr": "부산광역시 연제구",
-		"addr_lv1": "부산광역시",
-		"addr_lv2": "연제구",
-		"apply_nums": "139세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "01",
-		"type": "APT 특별공급",
-		"name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
-		"addr": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
-		"short_addr": "경기도 남양주시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "남양주시",
-		"apply_nums": "379세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505&houseSecd=01",
-		"in_date": "20261130",
-		"hsecd": "01",
-		"rse": "03",
-		"type": "APT 2순위",
-		"name": "경희궁 에피트",
-		"addr": "서울특별시 종로구 교남동 28번지 일원",
-		"short_addr": "서울특별시 종로구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "종로구",
-		"apply_nums": "134세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026850058&pblancNo=2026850058&houseSecd=03",
-		"in_date": "20261130",
-		"hsecd": "03",
-		"rse": "04",
-		"type": "",
-		"name": "부경경마공원역 대방 디에트르 더리버(AP1BL)"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026850057&pblancNo=2026850057&houseSecd=03",
-		"in_date": "20261130",
-		"hsecd": "03",
-		"rse": "04",
-		"type": "",
-		"name": "의왕 백운밸리 리젠시빌 란트"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304&houseSecd=04",
-		"in_date": "20261130",
-		"hsecd": "04",
-		"rse": "06",
-		"type": "무순위/취소후재공급",
-		"name": "더샵 분당하이스트(2차)",
-		"addr": "경기도 성남시 분당구 정자동 90번지",
-		"short_addr": "경기도 성남시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "성남시",
-		"apply_nums": "34세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303&houseSecd=04",
-		"in_date": "20261130",
-		"hsecd": "04",
-		"rse": "06",
-		"type": "무순위/취소후재공급",
-		"name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
-		"addr": "경기도 화성시 동탄구 동탄신리천로8길 17, 동탄신도시 금강펜테리움 7차 센트럴파크",
-		"short_addr": "경기도 화성시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "화성시",
-		"apply_nums": "4세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910294&pblancNo=2026910294&houseSecd=04",
-		"in_date": "20261130",
-		"hsecd": "04",
-		"rse": "06",
-		"type": "무순위/취소후재공급",
-		"name": "신분평 에피트 더웨이시티",
-		"addr": "충청북도 청주시 서원구 장성동 135번지 일원(장성지구 A2블럭)",
-		"short_addr": "충청북도 청주시",
-		"addr_lv1": "충청북도",
-		"addr_lv2": "청주시",
-		"apply_nums": "395세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910289&pblancNo=2026910289&houseSecd=04",
-		"in_date": "20261130",
-		"hsecd": "04",
-		"rse": "06",
-		"type": "무순위/취소후재공급",
-		"name": "이안 엑소디움 에이펙스",
-		"addr": "대구광역시 달서구 감삼동 599-51 (도로명주소 : 대구광역시 달서구 달구벌대로 1514)",
-		"short_addr": "대구광역시 달서구",
-		"addr_lv1": "대구광역시",
-		"addr_lv2": "달서구",
-		"apply_nums": "6세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305&houseSecd=04",
-		"in_date": "20261130",
-		"hsecd": "04",
-		"rse": "06",
-		"type": "무순위/취소후재공급",
-		"name": "판교TH212(2차)",
-		"addr": "경기도 성남시 분당구 판교대장지구 B2, B3BL",
-		"short_addr": "경기도 성남시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "성남시",
-		"apply_nums": "1세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026930048&pblancNo=2026930048&houseSecd=06",
-		"in_date": "20261130",
-		"hsecd": "06",
-		"rse": "07",
-		"type": "",
-		"name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
-		"addr": "경기도 화성시 신동 동탄2택지개발지구(A57-2블럭)",
-		"short_addr": "경기도 화성시",
-		"addr_lv1": "경기도",
-		"addr_lv2": "화성시",
-		"apply_nums": "1세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261130",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585&houseSecd=01",
 		"in_date": "20261201",
 		"hsecd": "01",
@@ -1266,6 +997,254 @@
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261231",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270101",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270102",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270103",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270104",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270105",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270106",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270107",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270108",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270109",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270110",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270111",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270112",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270113",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270114",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270115",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270116",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270117",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270118",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270119",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270120",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270121",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270122",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270123",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270124",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270125",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270126",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270127",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270128",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270129",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270130",
+		"hsecd": null,
+		"rse": "12",
+		"type": "",
+		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
+		"in_date": "20270131",
 		"hsecd": null,
 		"rse": "12",
 		"type": "",
