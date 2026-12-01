@@ -556,6 +556,45 @@
 		"apply_nums": "987세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312&houseSecd=04",
+		"in_date": "20261207",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "아크메르 동탄 95",
+		"addr": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+		"short_addr": "경기도 화성특례시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "화성특례시",
+		"apply_nums": "182세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313&houseSecd=04",
+		"in_date": "20261207",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "아크메르 동탄 99",
+		"addr": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+		"short_addr": "경기도 화성특례시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "화성특례시",
+		"apply_nums": "371세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026930049&pblancNo=2026930049&houseSecd=06",
+		"in_date": "20261207",
+		"hsecd": "06",
+		"rse": "07",
+		"type": "",
+		"name": "e편한세상 시흥장현 퍼스트베뉴",
+		"addr": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+		"short_addr": "경기도 시흥시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "시흥시",
+		"apply_nums": "1세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261207",
 		"hsecd": null,
@@ -679,6 +718,19 @@
 		"addr_lv1": "부산광역시",
 		"addr_lv2": "기장군",
 		"apply_nums": "1968세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308&houseSecd=04",
+		"in_date": "20261208",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "화성 향남 롯데캐슬 시그니처",
+		"addr": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+		"short_addr": "경기도 화성시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "화성시",
+		"apply_nums": "37세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
@@ -859,12 +911,38 @@
 		"name": null
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618&houseSecd=01",
+		"in_date": "20261214",
+		"hsecd": "01",
+		"rse": "01",
+		"type": "APT 특별공급",
+		"name": "의왕역 한신더휴(조합원 취소분)",
+		"addr": "경기도 의왕시 삼동 244-1번지 일원",
+		"short_addr": "경기도 의왕시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "의왕시",
+		"apply_nums": "16세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261214",
 		"hsecd": null,
 		"rse": "12",
 		"type": "",
 		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618&houseSecd=01",
+		"in_date": "20261215",
+		"hsecd": "01",
+		"rse": "02",
+		"type": "APT 1순위",
+		"name": "의왕역 한신더휴(조합원 취소분)",
+		"addr": "경기도 의왕시 삼동 244-1번지 일원",
+		"short_addr": "경기도 의왕시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "의왕시",
+		"apply_nums": "16세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
@@ -875,12 +953,38 @@
 		"name": null
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618&houseSecd=01",
+		"in_date": "20261216",
+		"hsecd": "01",
+		"rse": "02",
+		"type": "APT 1순위",
+		"name": "의왕역 한신더휴(조합원 취소분)",
+		"addr": "경기도 의왕시 삼동 244-1번지 일원",
+		"short_addr": "경기도 의왕시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "의왕시",
+		"apply_nums": "16세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261216",
 		"hsecd": null,
 		"rse": "12",
 		"type": "",
 		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618&houseSecd=01",
+		"in_date": "20261217",
+		"hsecd": "01",
+		"rse": "03",
+		"type": "APT 2순위",
+		"name": "의왕역 한신더휴(조합원 취소분)",
+		"addr": "경기도 의왕시 삼동 244-1번지 일원",
+		"short_addr": "경기도 의왕시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "의왕시",
+		"apply_nums": "16세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
