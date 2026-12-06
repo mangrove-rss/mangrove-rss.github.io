@@ -1,35 +1,6 @@
 [
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589&houseSecd=01",
-		"in_date": "20261203",
-		"hsecd": "01",
-		"rse": "02",
-		"type": "APT 1순위",
-		"name": "트리븐 가흥",
-		"addr": "경상북도 영주시 가흥동 1059-10 일원",
-		"short_addr": "경상북도 영주시",
-		"addr_lv1": "경상북도",
-		"addr_lv2": "영주시",
-		"apply_nums": "765세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
-		"in_date": "20261203",
-		"hsecd": "11",
-		"rse": "11",
-		"type": "",
-		"name": "금정역 개성로니엘(5차)"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261203",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589&houseSecd=01",
 		"in_date": "20261204",
 		"hsecd": "01",
 		"rse": "03",
