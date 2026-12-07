@@ -1,34 +1,5 @@
 [
 	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589&houseSecd=01",
-		"in_date": "20261204",
-		"hsecd": "01",
-		"rse": "03",
-		"type": "APT 2순위",
-		"name": "트리븐 가흥",
-		"addr": "경상북도 영주시 가흥동 1059-10 일원",
-		"short_addr": "경상북도 영주시",
-		"addr_lv1": "경상북도",
-		"addr_lv2": "영주시",
-		"apply_nums": "765세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
-		"in_date": "20261204",
-		"hsecd": "11",
-		"rse": "11",
-		"type": "",
-		"name": "금정역 개성로니엘(5차)"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261204",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261205",
 		"hsecd": null,
@@ -731,6 +702,32 @@
 		"addr_lv1": "서울특별시",
 		"addr_lv2": "성동구",
 		"apply_nums": "17세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321&houseSecd=04",
+		"in_date": "20261214",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "청라 아크원 푸르지오",
+		"addr": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+		"short_addr": "인천광역시 서해구",
+		"addr_lv1": "인천광역시",
+		"addr_lv2": "서해구",
+		"apply_nums": "324세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320&houseSecd=04",
+		"in_date": "20261214",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "평택 고덕 우미 린 더 프리미어",
+		"addr": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+		"short_addr": "경기도 평택시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "평택시",
+		"apply_nums": "5세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
