@@ -1,14 +1,6 @@
 [
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261205",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261206",
 		"hsecd": null,
 		"rse": "12",
@@ -589,6 +581,14 @@
 		"name": "두정역 푸르지오 그랑피크"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+		"in_date": "20261211",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "풍무역세권 수자인 그라센트 2차(6차)"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261211",
 		"hsecd": null,
@@ -610,6 +610,14 @@
 		"apply_nums": "17세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+		"in_date": "20261212",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "풍무역세권 수자인 그라센트 2차(6차)"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261212",
 		"hsecd": null,
@@ -629,6 +637,14 @@
 		"addr_lv1": "서울특별시",
 		"addr_lv2": "성동구",
 		"apply_nums": "17세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+		"in_date": "20261213",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "풍무역세권 수자인 그라센트 2차(6차)"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
@@ -704,6 +720,19 @@
 		"apply_nums": "17세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315&houseSecd=04",
+		"in_date": "20261214",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "중앙하이츠 구성 플랫폼시티",
+		"addr": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+		"short_addr": "경기도 용인시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "용인시",
+		"apply_nums": "21세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321&houseSecd=04",
 		"in_date": "20261214",
 		"hsecd": "04",
@@ -728,6 +757,14 @@
 		"addr_lv1": "경기도",
 		"addr_lv2": "평택시",
 		"apply_nums": "5세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+		"in_date": "20261214",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "풍무역세권 수자인 그라센트 2차(6차)"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
@@ -801,6 +838,14 @@
 		"addr_lv1": "서울특별시",
 		"addr_lv2": "성동구",
 		"apply_nums": "17세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+		"in_date": "20261215",
+		"hsecd": "11",
+		"rse": "11",
+		"type": "",
+		"name": "풍무역세권 수자인 그라센트 2차(6차)"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
