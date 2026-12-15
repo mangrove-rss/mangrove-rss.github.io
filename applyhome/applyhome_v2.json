@@ -1,35 +1,6 @@
 [
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
-		"in_date": "20261212",
-		"hsecd": "02",
-		"rse": "05",
-		"type": "오피스텔/도시형생활주택/민간임대",
-		"name": "왕십리역 어반홈스 A동",
-		"addr": "서울특별시 성동구 도선동 114,115번지",
-		"short_addr": "서울특별시 성동구",
-		"addr_lv1": "서울특별시",
-		"addr_lv2": "성동구",
-		"apply_nums": "17세대"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
-		"in_date": "20261212",
-		"hsecd": "11",
-		"rse": "11",
-		"type": "",
-		"name": "풍무역세권 수자인 그라센트 2차(6차)"
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261212",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
 		"in_date": "20261213",
 		"hsecd": "02",
 		"rse": "05",
@@ -518,6 +489,19 @@
 		"apply_nums": "70세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634&houseSecd=01",
+		"in_date": "20261221",
+		"hsecd": "01",
+		"rse": "01",
+		"type": "APT 특별공급",
+		"name": "영등 해모로 에클라임",
+		"addr": "전북특별자치도 익산시 영등동 530-1번지",
+		"short_addr": "전북특별자치도 익산시",
+		"addr_lv1": "전북특별자치도",
+		"addr_lv2": "익산시",
+		"apply_nums": "393세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629&houseSecd=01",
 		"in_date": "20261221",
 		"hsecd": "01",
@@ -625,6 +609,19 @@
 		"apply_nums": "70세대"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634&houseSecd=01",
+		"in_date": "20261222",
+		"hsecd": "01",
+		"rse": "02",
+		"type": "APT 1순위",
+		"name": "영등 해모로 에클라임",
+		"addr": "전북특별자치도 익산시 영등동 530-1번지",
+		"short_addr": "전북특별자치도 익산시",
+		"addr_lv1": "전북특별자치도",
+		"addr_lv2": "익산시",
+		"apply_nums": "393세대"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629&houseSecd=01",
 		"in_date": "20261222",
 		"hsecd": "01",
@@ -730,6 +727,19 @@
 		"addr_lv1": "부산광역시",
 		"addr_lv2": "부산진구",
 		"apply_nums": "70세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634&houseSecd=01",
+		"in_date": "20261223",
+		"hsecd": "01",
+		"rse": "03",
+		"type": "APT 2순위",
+		"name": "영등 해모로 에클라임",
+		"addr": "전북특별자치도 익산시 영등동 530-1번지",
+		"short_addr": "전북특별자치도 익산시",
+		"addr_lv1": "전북특별자치도",
+		"addr_lv2": "익산시",
+		"apply_nums": "393세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629&houseSecd=01",
