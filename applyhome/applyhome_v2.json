@@ -1,14 +1,6 @@
 [
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261218",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20261219",
 		"hsecd": null,
 		"rse": "12",
@@ -648,6 +640,45 @@
 		"addr_lv1": "경기도",
 		"addr_lv2": "양주시",
 		"apply_nums": "240세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325&houseSecd=04",
+		"in_date": "20261228",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "더샵 트리센트(조합원 자격상실 세대분)",
+		"addr": "부산광역시 남구 문현동 334번지 일원",
+		"short_addr": "부산광역시 남구",
+		"addr_lv1": "부산광역시",
+		"addr_lv2": "남구",
+		"apply_nums": "2세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326&houseSecd=04",
+		"in_date": "20261228",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "아르뮤제자이",
+		"addr": "경기도 안산시 상록구 성포동 586번지 일원",
+		"short_addr": "경기도 안산시",
+		"addr_lv1": "경기도",
+		"addr_lv2": "안산시",
+		"apply_nums": "156세대"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330&houseSecd=04",
+		"in_date": "20261228",
+		"hsecd": "04",
+		"rse": "06",
+		"type": "무순위/취소후재공급",
+		"name": "호반써밋 초량",
+		"addr": "부산광역시 동구 초량3동 659번지 일원",
+		"short_addr": "부산광역시 동구",
+		"addr_lv1": "부산광역시",
+		"addr_lv2": "동구",
+		"apply_nums": "45세대"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
