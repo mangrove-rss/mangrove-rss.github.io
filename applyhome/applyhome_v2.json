@@ -1,13 +1,5 @@
 [
 	{
-		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
-		"in_date": "20261227",
-		"hsecd": null,
-		"rse": "12",
-		"type": "",
-		"name": null
-	},
-	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616&houseSecd=01",
 		"in_date": "20261228",
 		"hsecd": "01",
@@ -526,6 +518,14 @@
 		"name": "장안 솔렌시아 아파트"
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026850060&pblancNo=2026850060&houseSecd=03",
+		"in_date": "20270105",
+		"hsecd": "03",
+		"rse": "04",
+		"type": "",
+		"name": "서면 지원 더뷰 드림아파트(공공지원민간임대)"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
 		"in_date": "20270105",
 		"hsecd": "02",
@@ -590,6 +590,14 @@
 		"rse": "03",
 		"type": "APT 2순위",
 		"name": "장안 솔렌시아 아파트"
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026850060&pblancNo=2026850060&houseSecd=03",
+		"in_date": "20270106",
+		"hsecd": "03",
+		"rse": "04",
+		"type": "",
+		"name": "서면 지원 더뷰 드림아파트(공공지원민간임대)"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
@@ -664,6 +672,14 @@
 		"name": null
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647&houseSecd=01",
+		"in_date": "20270111",
+		"hsecd": "01",
+		"rse": "01",
+		"type": "APT 특별공급",
+		"name": "구리갈매역세권 S-1블록 우미 린 더 시그니처"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636&houseSecd=01",
 		"in_date": "20270111",
 		"hsecd": "01",
@@ -680,12 +696,28 @@
 		"name": null
 	},
 	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647&houseSecd=01",
+		"in_date": "20270112",
+		"hsecd": "01",
+		"rse": "02",
+		"type": "APT 1순위",
+		"name": "구리갈매역세권 S-1블록 우미 린 더 시그니처"
+	},
+	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
 		"in_date": "20270112",
 		"hsecd": null,
 		"rse": "12",
 		"type": "",
 		"name": null
+	},
+	{
+		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647&houseSecd=01",
+		"in_date": "20270113",
+		"hsecd": "01",
+		"rse": "03",
+		"type": "APT 2순위",
+		"name": "구리갈매역세권 S-1블록 우미 린 더 시그니처"
 	},
 	{
 		"link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=None&pblancNo=None&houseSecd=None",
